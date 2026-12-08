@@ -1,6 +1,8 @@
-# Occluded_Age_Estimation_Datasets
+# Evaluating Age Estimation Robustness Under Realistic Facial Occlusions
 
 This repository contains the occluded versions of three age estimation datasets.
+
+![Architecture Pipeline](ICPR_Pipeline.png)
 
 ## Datasets
 - FG-NET-O8
