@@ -1,15 +1,20 @@
 # Evaluating Age Estimation Robustness Under Realistic Facial Occlusions
 
-This repository contains the occluded versions of three age estimation datasets.
+This repository provides the occluded versions of three age estimation datasets introduced in the paper "Evaluating Age Estimation Robustness Under Realistic Facial Occlusions", ICPR 2026
+([paper](https://link.springer.com/chapter/10.1007/978-3-032-31927-2_11)).
 
-![Architecture Pipeline](ICPR_Pipeline.png)
+![Occlusion Pipeline](ICPR_Pipeline.png)
 
 ## Datasets
+
+Each dataset is an occluded version of the original dataset, covering 8 occlusion types (O8):
+
 - FG-NET-O8
 - APPA-REAL-O8
 - MORPH-O8
 
 ## Occlusion Types
+
 - Sunglasses
 - Surgical Masks
 - Mouth Scarves
@@ -20,17 +25,20 @@ This repository contains the occluded versions of three age estimation datasets.
 - Periocular Makeup
 
 ## Dataset Links
+
 Please use the following links to download the datasets:
 
-- APPA-REAL-O8: https://drive.google.com/file/d/19R1lXnsb0l6woDkfZpIyinuVG3y7zPRh/view?usp=sharing
 - FG-NET-O8: https://drive.google.com/file/d/1mkg4y-BAhGdf1XbjPP-UyDW5kQGpPfMQ/view?usp=sharing
+- APPA-REAL-O8: https://drive.google.com/file/d/19R1lXnsb0l6woDkfZpIyinuVG3y7zPRh/view?usp=sharing
 - MORPH-O8: https://drive.google.com/file/d/1U94w8su46SEhtcJ8EXgsk54rZG-cl1Ol/view?usp=sharing
 
+## License
+
+The occluded datasets are derived from the original FG-NET, APPA-REAL and MORPH datasets and are provided for non-commercial research purposes only. Users must also comply with the license terms of the original datasets.
 
 ## Citation
 
-If you use any of our datasets in your research or find our work useful, 
-please cite the following paper:
+If you use any of our datasets in your research or find our work useful, please cite the following paper:
 
 ```bibtex
 @InProceedings{10.1007/978-3-032-31927-2_11,
@@ -45,5 +53,3 @@ please cite the following paper:
   isbn      = {978-3-032-31927-2}
 }
 ```
-
-**Paper:** [Evaluating Age Estimation Robustness Under Realistic Facial Occlusions](https://doi.org/10.1007/978-3-032-31927-2_11)
